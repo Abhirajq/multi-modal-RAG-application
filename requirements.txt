@@ -1,0 +1,22 @@
+# Versions the notebook ran with: Google Colab, Python 3.10, July 2024.
+# Newer LlamaIndex releases changed these APIs, so the pins matter.
+llama-index==0.10.55
+llama-index-core==0.10.55
+llama-index-embeddings-clip==0.1.5
+llama-index-multi-modal-llms-openai==0.1.7
+llama-index-llms-openai==0.1.25
+llama-index-vector-stores-qdrant==0.2.11
+qdrant-client==1.10.1
+openai==1.35.13
+torch==2.2.2
+torchvision==0.17.2
+numpy<2
+ftfy==6.2.0
+regex==2024.5.15
+tqdm==4.66.4
+pillow==10.4.0
+requests==2.31.0
+matplotlib==3.7.1
+scikit-image
+# OpenAI CLIP, used by llama-index-embeddings-clip for image embeddings (not on PyPI).
+git+https://github.com/openai/CLIP.git
